@@ -4,7 +4,7 @@ import TodoList from "./components/TodoList";
 
 export default function Index() {
   return (
-    <SafeAreaView style={{ flex: 1 }}>
+    <SafeAreaView style={{ flex: 1, backgroundColor: '#6366f1' }}>
       <TodoList />
     </SafeAreaView>
   );
